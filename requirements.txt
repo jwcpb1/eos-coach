@@ -1,0 +1,6 @@
+streamlit==1.50.0
+chromadb>=0.4.0
+openai>=1.0.0
+langchain>=0.0.300
+python-dotenv>=1.0.0
+pathlib2>=2.3.0
