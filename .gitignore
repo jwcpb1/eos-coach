@@ -1,11 +1,11 @@
-# Environment variables (contains API keys)
+# Environment files
 .env
 .streamlit/secrets.toml
 
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
+*.class
 *.so
 .Python
 build/
@@ -21,21 +21,14 @@ sdist/
 var/
 wheels/
 pip-wheel-metadata/
-share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-MANIFEST
 
 # Virtual environments
-.venv/
 venv/
-ENV/
 env/
-
-# ChromaDB database files
-chroma_db/
-.chroma/
+ENV/
 
 # IDE
 .vscode/
@@ -47,15 +40,6 @@ chroma_db/
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# PDF files (large binary files)
-*.pdf
+# ChromaDB (keep the structure but not the data for deployment)
+chroma_db/*.bin
+chroma_db/*.json
